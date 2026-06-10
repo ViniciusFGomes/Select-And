@@ -1,0 +1,219 @@
+#### Exercício 31
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderDetailID %4 =0 
+AND OrderID <300  
+ORDER BY Quantity
+
+#### Exercício 32
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE Quantity <5
+AND OrderID BETWEEN 100 AND 1000
+ORDER BY ProductID
+
+#### Exercício 33
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE ProductID >15
+AND OrderID LIKE '%2'
+ORDER BY Quantity
+
+#### Exercício 34
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE Quantity <12
+AND OrderDetailID >150
+ORDER BY OrderID
+
+#### Exercício 35
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE ProductID BETWEEN 20 AND 40
+AND Quantity %3 = 0
+ORDER BY Quantity
+
+#### Exercício 36
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderID >700
+AND Quantity >40 
+ORDER BY ProductID
+
+#### Exercício 37
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE ProductID %8=0
+AND OrderID <400 
+ORDER BY Quantity
+
+#### Exercício 38
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE Quantity >15
+AND OrderDetailID LIKE '%4' 
+ORDER BY OrderID
+
+#### Exercício 39 
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderID <100
+AND ProductID BETWEEN 10 AND 20
+ORDER BY OrderDetailID
+
+#### Exercício 40
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE Quantity <30
+AND ProductID %5=0
+ORDER BY OrderID
+
+#### Exercício 41
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE Quantity <20
+AND ProductID LIKE '%9'
+ORDER BY OrderDetailID
+
+#### Exercício 42
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderID %5=0
+AND ProductID BETWEEN 15 AND 30
+ORDER BY Quantity
+
+#### Exercício 43
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderDetailID %7=0
+AND Quantity BETWEEN 25 AND 50
+ORDER BY OrderID
+
+#### Exercício 44
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderID <250
+AND Quantity %6=0
+ORDER BY ProductID
+
+#### Exercício 45 
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderDetailID BETWEEN 50 AND 150
+AND ProductID >20
+ORDER BY Quantity
+
+#### Exercício 46 
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderID =350
+AND Quantity >30
+ORDER BY ProductID
+
+#### Exercício 47
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderDetailID %2=0
+AND ProductID LIKE '%0'
+ORDER BY OrderID
+
+#### Exercício 48
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE Quantity BETWEEN 10 AND 25
+AND ProductID <50
+ORDER BY Quantity
+
+#### Exercício 49
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderID LIKE '%1'
+AND Quantity %5=0
+ORDER BY OrderDetailID
+
+#### Exercício 50 
+
+SELECT OrderDetailID AS 'Detalhe do pedido',
+OrderID AS 'ID do pedido',
+ProductID AS 'ID do produto', 
+Quantity AS 'Quantidade'
+FROM OrderDetails
+WHERE OrderDetailID >300
+AND Quantity <12
+ORDER BY OrderID
